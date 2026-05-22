@@ -1,0 +1,151 @@
+﻿
+@{
+    var primerBanda = new List<SelectListItem>()
+{
+  new SelectListItem(){
+    Text="Negro",
+    Value="0"
+ },
+ new SelectListItem(){
+  Text="Marron",
+ Value="1"
+    },
+ new SelectListItem(){
+ Text="Rojo",
+Value="2"
+   },
+ new SelectListItem(){
+ Text="Naranja",
+Value="3"
+   },
+  new SelectListItem(){
+ Text="Amarillo",
+Value="4"
+   },
+    new SelectListItem(){
+ Text="Verde",
+Value="5"
+   },
+        new SelectListItem(){
+ Text="Azul",
+Value="6"
+   },
+    new SelectListItem(){
+ Text="Morado",
+Value="7"
+   },
+        new SelectListItem(){
+ Text="Gris",
+Value="8"
+   },
+     new SelectListItem(){
+ Text="Blaco",
+Value="9"
+   },
+ };
+}
+<br />
+
+<label> Escoje un valor </label>
+@Html.DropDownList("miDropDownList", primerBanda)
+@*Segunda lista*@
+@{
+    var SegundaBanda = new List<SelectListItem>()
+{
+  new SelectListItem(){
+    Text="Negro",
+    Value="0"
+ },
+ new SelectListItem(){
+  Text="Marron",
+ Value="1"
+    },
+ new SelectListItem(){
+ Text="Rojo",
+Value="2"
+   },
+ new SelectListItem(){
+ Text="Naranja",
+Value="3"
+   },
+  new SelectListItem(){
+ Text="Amarillo",
+Value="4"
+   },
+    new SelectListItem(){
+ Text="Verde",
+Value="5"
+   },
+        new SelectListItem(){
+ Text="Azul",
+Value="6"
+   },
+    new SelectListItem(){
+ Text="Morado",
+Value="7"
+   },
+        new SelectListItem(){
+ Text="Gris",
+Value="8"
+   },
+     new SelectListItem(){
+ Text="Blaco",
+Value="9"
+   },
+ };
+}
+<br />
+
+<label> Segunda Banda  </label>
+@Html.DropDownList("miDropDownList", SegundaBanda)
+
+@{
+    var TeceraBanda = new List<SelectListItem>()
+{
+ new SelectListItem(){
+    Text="Negro",
+    Value="0"
+ },
+ new SelectListItem(){
+  Text="Marron",
+ Value="10"
+    },
+ new SelectListItem(){
+ Text="Rojo",
+Value="100"
+   },
+ new SelectListItem(){
+ Text="Naranja",
+Value="1000"
+   },
+  new SelectListItem(){
+ Text="Amarillo",
+Value="10000"
+   },
+    new SelectListItem(){
+ Text="Verde",
+Value="100000"
+   },
+        new SelectListItem(){
+ Text="Azul",
+Value="1000000"
+   },
+    new SelectListItem(){
+ Text="Morado",
+Value="10000000"
+   },
+        new SelectListItem(){
+ Text="Gris",
+Value="100000000"
+   },
+     new SelectListItem(){
+ Text="Blaco",
+Value="1000000000"
+   },
+ };
+}
+<br />
+
+<label> Tercera Banda </label>
+@Html.DropDownList("miDropDownList", TeceraBanda)
+

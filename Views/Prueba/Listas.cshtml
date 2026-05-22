@@ -1,0 +1,19 @@
+﻿
+@{
+    var listado = new List<SelectListItem>()
+ {
+ new SelectListItem(){
+    Text="Si",
+    Value="1"
+ },
+ new SelectListItem(){
+  Text="NO",
+ Value="2"
+    }
+ };
+}
+<br />
+
+<label> Escoje un valor </label>
+@Html.DropDownList("miDropDownList", listado) 
+

@@ -120,13 +120,16 @@
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="App_Start\FilterConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\CinepolisController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\PruebaController.cs" />
+    <Compile Include="Controllers\ResistenciaController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
     <Compile Include="Models\Cinepolis.cs" />
     <Compile Include="Models\Persona.cs" />
+    <Compile Include="Models\Resistencia.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -149,6 +152,10 @@
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
+    <Content Include="Image\cies.jfif" />
+    <Content Include="Image\cine.jpg" />
+    <Content Include="Image\cinepoli.png" />
+    <Content Include="Image\Cinepolis.png" />
     <Content Include="Scripts\bootstrap.bundle.js" />
     <Content Include="Scripts\bootstrap.bundle.min.js" />
     <Content Include="Scripts\bootstrap.esm.js" />
@@ -183,9 +190,20 @@
     <Content Include="Views\Prueba\Index.cshtml" />
     <Content Include="Views\Prueba\Contacto.cshtml" />
     <Content Include="Views\Prueba\Empleado.cshtml" />
+    <Content Include="Views\Cinepolis\Cinepolis.cshtml" />
+    <Content Include="Views\Prueba\DisplayTemplates\Boolean.cshtml" />
+    <Content Include="Views\Prueba\DisplayTemplates\DateTime.cshtml" />
+    <Content Include="Views\Prueba\DisplayTemplates\Persona.cshtml" />
+    <Content Include="Views\Prueba\EditorTemplates\DateTime.cshtml" />
+    <Content Include="Views\Prueba\Listas.cshtml" />
+    <Content Include="Views\Resistencia\Resistencia.cshtml" />
+    <Content Include="Views\Resistencia\Listas.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />
+    <Folder Include="Services\" />
+    <Folder Include="Views\NewFolder1\" />
+    <Folder Include="Views\NewFolder2\" />
     <Folder Include="Views\Persona\" />
   </ItemGroup>
   <ItemGroup>
